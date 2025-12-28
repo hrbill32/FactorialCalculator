@@ -1,0 +1,38 @@
+﻿<Window x:Class="FactorialCalculator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FactorialCalculator"
+        mc:Ignorable="d"
+        Title="Factorial calculator" Height="500" Width="800" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize" Loaded="Window_Loaded">
+    <StackPanel Margin="10">
+        <Label>
+            Number:
+        </Label>
+        <TextBox x:Name="NumberTextBox"/>
+        <Button x:Name="CalculateButton" Width="200" Margin="0,10,0,10" Click="CalculateButton_Click">
+            Calculate factorial
+        </Button>
+        <Label>
+            Factorial:
+        </Label>
+        <TextBox x:Name="FactorialTextBox" Height="250" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"/>
+        <StackPanel Orientation="Horizontal">
+            <Label>
+                Factorial digits:
+            </Label>
+            <Label x:Name="DigitsLabel">
+                -
+            </Label>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <Label>
+                Time elapsed:
+            </Label>
+            <Label x:Name="TimeElapsedLabel">
+                -
+            </Label>
+        </StackPanel>
+    </StackPanel>
+</Window>
